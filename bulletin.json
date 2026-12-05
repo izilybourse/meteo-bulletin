@@ -1,0 +1,55 @@
+{
+ "source": "https://meteofrance.re/fr",
+ "titre": "BULLETIN DE PREVISIONS METEOROLOGIQUES",
+ "emission": "Bulletin émis le samedi 05 décembre 2026 à 15 heures locales de La Réunion (UTC+4)",
+ "emission_iso": "2026-12-05T15:00:00+04:00",
+ "recupere": "2026-12-05T17:30:57Z",
+ "sections": [
+  {
+   "titre": "Situation générale",
+   "paragraphes": [
+    "Pas de vigilance particulière",
+    "Le vent tourne au Nord Est en se renforçant sur le Port et vers Saint Philippe."
+   ]
+  },
+  {
+   "titre": "Prévisions pour la nuit du samedi 5 décembre 2026 au dimanche 6 décembre 2026",
+   "paragraphes": [
+    "En fin de soirée le ciel se dégage par l'Ouest, seule la frange littoral du Nord-Est, de Saint-Denis à Sainte-Rose en passant par Saint-André, reste sous les nuages et occasionnellement quelques averses. En seconde partie de nuit, les nuages délaissent la façade Est, s'évanouissent et offre à l'île un ciel complètement dégagé.",
+    "Le vent de Nord-Est est faible à modéré ; la nuit prochaine les brises sont prédominantes.",
+    "Les températures minimales sont comprises entre 20 et 25°C près du rivage, entre 14 et 18°C dans les terres, 9 à 10°C au Maïdo, au Pas de Bellecombe et à La Roche Écrite",
+    "La mer est peu agitée.."
+   ]
+  },
+  {
+   "titre": "Prévisions pour le dimanche 6 décembre 2026",
+   "paragraphes": [
+    "Au lever du jour, c'est un ciel agréable qui accueille cette journée dominicale. Au fil de la matinée, à la faveur d'une atmosphère chaude, humide et instable, les nuages de pentes s'installent sur le relief. Dans un premier temps c'est l'Est qui est concerné par l'ennuagement, vers la mi-journée la couverture nuageuse s'étale et envahit les pentes de l'Ouest. C'est aussi vers la mi-journée que viennent fleurir les premières averses, dans Salazie, dans les hauts de Bras-Panon, vers Sainte-Marie.",
+    "L'après-midi la couverture nuageuse s'épaissit nettement et rare sont les endroits où les rayons du soleil parviennent à se faufiler jusqu'à nous. Les averses se multiplient sur le Nord et le Nord-Est, devenant localement soutenue, voire orageuses. Au fil des heures les précipitations gagnent les hauteurs du Sud-Ouest, vers le Tampon, les Colimaçons, Salazie, et plus tard les contreforts du volcan. Elles sont attendues soutenues du côté de Sainte-Marie et Saint-Denis, là encore un coup de tonnerre n'est pas à exclure.",
+    "En toute fin de journée, les averses s'estompent et la couverture nuageuse se délite, annonçant ainsi une belle amélioration pour la soirée et la nuit suivante.",
+    "Le vent de Nord-Est se renforce, les rafales sont voisines de 40 à 50 km/h, temporairement 60 km/h tant sur le Nord-Est que sur le Sud-Est : de la Grande Chaloupe à Saint-Gilles ainsi que le long de la route des Laves et jusqu'à Saint-Philippe.",
+    "A la faveur du flux de Nord, les températures maximales remontent, elles oscillent entre 30 et 33°C sur le littoral, entre 22 et 25°C dans les terres, autour de 19°C au Maïdo et au Pas de Bellecombe.",
+    "La mer est peu agitée, localement agitée au vent au Nord-Ouest et au Sud-Est."
+   ]
+  },
+  {
+   "titre": "Prévisions pour le lundi 7 décembre 2026",
+   "paragraphes": [
+    "Typique temps d'été pour ce début de semaine. Malgré la présence de quelques nuages dans le ciel réunionnais au lever du jour, c'est un sentiment de beau temps qui prévaut. Mais peu à peu à partir du milieu de la matinée la couverture nuageuse se densifie et s'étale sur tout le département, s'accompagnant d'averses. Les pluies concernent quasiment toute l'île, mais particulièrement le Sud, du Tampon à la Pointe de la Table en passant par Saint-Pierre et les hauts où les cumuls peuvent être localement soutenus.",
+    "Le vent mollit nettement en matinée, et s'oriente au fil de la journée au Sud, puis au Sud-Est en se renforçant.",
+    "Les températures affichent une très légère baisse.",
+    "L'arrivée d'une nouvelle houle de Sud-Ouest s'amplifiant jusque vers 2 mètres 50, voire 3 mètres en fin de journée, rend la mer forte de la Pointe des Aigrettes à la Pointe de la Table en passant par Cap Chevron. Ailleurs, la mer est peu agitée à agitée."
+   ]
+  },
+  {
+   "titre": "Prévisions pour le mardi 8 décembre 2026",
+   "paragraphes": [
+    "Peu de changement de temps par rapport à la veille. L'atmosphère reste humide et instable, notamment l'après-midi.",
+    "Au lever du jour, les nuages sont déjà bien présents sur le département, seules les plages de l'Ouest et le littoral Nord bénéficient d'un temps plus cléments. Rapidement le ciel s'assombrit franchement quand bourgeonnent de joufflus cumuls, desquels s'échappent de belles averses, apportant parfois des cumuls significatifs.",
+    "L'après-midi, les averses concernent la quasi-totalité de l'île, mais principalement les hauts.",
+    "Le vent de Sud-Est est modéré avec des rafales voisines de 40 à 50 km/h le long des côtes exposées.",
+    "De la Pointe des Galets à la Pointe de la Table en passant par la Pointe au Sel la mer reste forte au déferlement d'une houle australe de Sud-Ouest voisine de 3 mètres et qui commence à s'amortir en fin de journée. Ailleurs la mer est peu agitée à agitée."
+   ]
+  }
+ ]
+}
