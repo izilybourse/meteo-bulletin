@@ -1,0 +1,49 @@
+{
+ "source": "https://meteofrance.re/fr/marine/ack",
+ "titre": "BULLETIN DE PREVISIONS MARINE POUR LA ZONE ACK (AMSTERDAM-CROZET-KERGUELEN)",
+ "emission": "Bulletin rédigé le dimanche 6 décembre 2026 à 17 UTC.",
+ "emission_iso": "2026-12-06T17:00:00+00:00",
+ "notes": [
+  "Vitesse du vent moyen en BEAUFORT. Les rafales peuvent être supérieures de 40% au vent moyen."
+ ],
+ "recupere": "2026-12-06T17:01:52Z",
+ "sections": [
+  {
+   "titre": "PARTIE 1 : Avis",
+   "paragraphes": [
+    "- Coup de vent en cours sur AMS, CRO et KER"
+   ]
+  },
+  {
+   "titre": "PARTIE 2 : Situation générale le dimanche 6 décembre 2026 à 12 UTC",
+   "paragraphes": [
+    "- Dépression 942 vers 53S/57E, déplacement vers le sud-est en se comblant. Front froid CF 23S/48E, 30S/57E, 38S/65E, 43S/70E, 50S/74E, 55S/73E, 58S/70E, 59S/58E. Occlusion OF 59S/58E, 56S/50E, 50S/48E, 47S/51E."
+   ]
+  },
+  {
+   "titre": "PARTIE 3 : Prévisions valables 24 heures du dimanche 6 décembre 2026 à 18 UTC au lundi 7 décembre 2026 à 18 UTC",
+   "paragraphes": [
+    "----- WAM (30S/40S, 50E/65E) -----",
+    "Pluie, averses et grains (CF).",
+    "VENT : secteur Ouest 4/6.",
+    "MER : très forte à grosse par houle d'Ouest à Sud-Ouest 4 à 6 m localement 7 m au sud.",
+    "VISI : mauvaise à très mauvaise sous précipitations.",
+    "----- AMS (30S/40S, 65E/80E) -----",
+    "Pluie, puis averses et grains (CF).",
+    "VENT : Nord 7/8 mollissant Nord-Ouest 4/6.",
+    "MER : agitée à forte devenant très forte à grosse par le sud-ouest. Arrivée d'une houle d'Ouest 4 à 5 m à l'ouest à la fin.",
+    "VISI : mauvaise à très mauvaise sous précipitations.",
+    "----- CRO (40S/50S, 50E/65E) -----",
+    "Pluie, neige, averses et grains (CF, OF).",
+    "VENT : secteur Ouest 7/8 , mollissant Ouest 4/6 bientôt.",
+    "MER : très forte à grosse. Houle d'Ouest à Nord-Ouest 5 à 7 m.",
+    "VISI : très mauvaise sous précipitations.",
+    "------ KER (40S/50S, 65E/80E) -----",
+    "Pluie, averses et grains (CF).",
+    "VENT : Nord 7/8 mollissant Nord-Ouest 4/6 à l'ouest bientôt.",
+    "MER : très forte à grosse. Houle de Nord-Ouest à Ouest 4 à 6 m.",
+    "VISI : mauvaise à très mauvaise sous précipitations."
+   ]
+  }
+ ]
+}

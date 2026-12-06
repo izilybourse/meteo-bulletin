@@ -1,0 +1,52 @@
+{
+ "source": "https://meteofrance.re/fr",
+ "titre": "BULLETIN DE PREVISIONS METEOROLOGIQUES",
+ "emission": "Bulletin émis le dimanche 06 décembre 2026 à 17 heures locales de La Réunion (UTC+4)",
+ "emission_iso": "2026-12-06T17:00:00+04:00",
+ "recupere": "2026-12-06T17:01:18Z",
+ "sections": [
+  {
+   "titre": "Situation générale",
+   "paragraphes": [
+    "Pas de vigilance particulière",
+    "Vent de secteur Nord modéré vers le Port et la route des laves dans une masse d'air humide."
+   ]
+  },
+  {
+   "titre": "Prévisions pour la nuit du dimanche 6 décembre 2026 au lundi 7 décembre 2026",
+   "paragraphes": [
+    "En ce début de soirée, des averses abordent l'île par le Nord-Ouest. Elles pourront concerner un arc côtier Nord, de la Pointe des Aigrettes à Saint-André en passant par la NRL. Le reste de l'île bénéficiera d'un ciel plutôt dégagé seulement contrarié par quelques nuages fins en altitude.",
+    "Le vent de Nord faiblit et laisse place aux brises.",
+    "L'ambiance chaude se maintient la nuit avec des minimales autour de 24-25°C vers le Port et Saint-Denis.",
+    "La mer est encore peu agitée cette nuit avant l'arrivée d'un train de houle australe lundi."
+   ]
+  },
+  {
+   "titre": "Prévisions pour le lundi 7 décembre 2026",
+   "paragraphes": [
+    "Typique temps d'été pour ce début de semaine : malgré la présence de quelques nuages à proximité du littoral Ouest et Nord au lever du jour, c'est un sentiment de beau temps qui prévaut aux premières heures de la matinée. Puis rapidement la couverture nuageuse se densifie dans l'intérieur et s'étale sur presque tout le département en cours de matinée, à l'exception de la côte Nord - vers Saint-Denis - qui conserve un meilleur ensoleillement. Les premières averses se manifestent dans les hauts de la moitié Sud dès la fin de matinée. Elles s'étendent ensuite plus largement à tout l'intérieur du territoire en après-midi, mais toujours avec une préférence pour les hauts du Sud où les cumuls peuvent être localement soutenus.",
+    "Le vent mollit temporairement en matinée, laissant les brises s'exprimer avant qu'il ne s'établisse Sud-Est en fin d'après-midi en se renforçant.",
+    "Les maximales affichent une légère baisse en raison de la couverture nuageuse et des averses, mais l'ambiance demeure lourde dans les bas.",
+    "L'arrivée d'une longue houle de Sud-Ouest s'amplifiant jusqu'à 2 mètres 50 l'après-midi puis 3 mètres en fin de journée rend la mer forte de la Pointe des Aigrettes à la Pointe de la Table en passant par le Cap Chevron. Ailleurs, la mer est peu agitée à agitée."
+   ]
+  },
+  {
+   "titre": "Prévisions pour le mardi 8 décembre 2026",
+   "paragraphes": [
+    "L'atmosphère reste humide et instable.",
+    "Au lever du jour les plages de l'Ouest et le littoral Nord bénéficient d'un beau soleil, mais les nuages sont déjà bien présents sur le Sud-Est de l'île autour du Volcan et vers le Sud Sauvage. Rapidement le ciel s'assombrit sur les hauts et dans l'intérieur. Sur les reliefs du Sud-Est (Volcan, Grand-Coude, les Plaines...) de joufflus cumuls bourgeonnent et laissent échapper de belles averses, apportant parfois des cumuls significatifs. Les averses sont moins soutenues ailleurs, et le littoral Ouest et Nord conservent des éclaircies.",
+    "Le vent de Sud-Est est modéré avec des rafales voisines de 40 à 50 km/h le long des côtes exposées (secteurs de Champ Borne et de l'Étang-Salé).",
+    "De la Pointe des Galets à la Pointe de la Table en passant par la Pointe au Sel la mer reste forte au déferlement d'une houle australe de Sud-Ouest entre 3 mètres et 3 mètres 50 qui commence à s'amortir en fin de journée. Ailleurs la mer est peu agitée à agitée."
+   ]
+  },
+  {
+   "titre": "Prévisions pour le mercredi 9 décembre 2026",
+   "paragraphes": [
+    "Comme la veille, la journée démarre par un beau soleil sur une bonne partie du territoire, mais les contreforts du Volcan et les hauts du Sud Sauvage sont déjà dans les nuages et reçoivent régulièrement quelques gouttes. Les hauts et l'intérieur de l'île renouent avec l'ennuagement quotidien au cours de la matinée et les averses éclatent de nouveau à la mi-journée et l'après-midi. Celles-ci pourraient être plus marquées dans les hauts du Nord de l'île, sur le massif de la Roche Écrite par exemple. À l'inverse, le littoral Sud-Ouest pourrait échapper aux nuages.",
+    "Le vent de Sud-Est est bien en place, et souffle encore autour de 50 km/h sur les mêmes zones que la veille.",
+    "L'ambiance est toujours lourde avec des températures minimales élevées (24-26°C sur le littoral Nord-Ouest), et des maximales vers 30-32°C le plus souvent sur les littoraux.",
+    "La houle de Sud-Ouest continue de s'amortir et repasse sous les 2 mètres 50 partout en cours d'après-midi."
+   ]
+  }
+ ]
+}
