@@ -1,0 +1,49 @@
+{
+ "source": "https://meteofrance.re/fr",
+ "titre": "BULLETIN DE PREVISIONS METEOROLOGIQUES",
+ "emission": "Bulletin émis le samedi 12 décembre 2026 à 16 heures locales de La Réunion (UTC+4)",
+ "emission_iso": "2026-12-12T16:00:00+04:00",
+ "recupere": "2026-12-12T16:30:59Z",
+ "sections": [
+  {
+   "titre": "Situation générale",
+   "paragraphes": [
+    "Pas de vigilance particulière.",
+    "Averses plus marquées dimanche."
+   ]
+  },
+  {
+   "titre": "Prévisions pour la nuit du samedi 12 décembre 2026 au dimanche 13 décembre 2026",
+   "paragraphes": [
+    "La région Est reste sous la menace de quelques averses dans la nuit mais pas de quoi remplir une marmite. Ailleurs on compose avec une couche de nuages d'altitude plus ou moins épais qui voilent souvent les étoiles.",
+    "Le vent est encore sensible sur le Sud Sauvage, ailleurs c'est plus calme."
+   ]
+  },
+  {
+   "titre": "Prévisions pour le dimanche 13 décembre 2026",
+   "paragraphes": [
+    "Peu de changement par rapport à samedi, on démarre joliment la journée sauf dans l'Est où le soleil se montre moins à son avantage, des passages d'averses sont même à redouter par moment. Avant la mi-journée le ciel des Hauts vire au gris et dans l'après-midi les coins de ciel bleu se font bien rares sauf dans le sud qui profite encore d'éclaircies. Le temps vire à l'averse en montagne, des averses de saison, beaucoup plus marquées que samedi, avec des cumuls significatifs sur le massif du Volcan, sur les Plaines de l'Est et du Nord. Ces pluies peuvent par endroit glisser jusqu'en bord de mer, notamment sur Saint-Denis.",
+    "Le vent d'Est se renforce légèrement par rapport à samedi avec des rafales à 50 km/h sur Saint-Pierre et la houle australe commence à monter pour atteindre 1 m50 à 2 m l'après-midi.",
+    "Les températures restent estivales mais sans excès."
+   ]
+  },
+  {
+   "titre": "Prévisions pour le lundi 14 décembre 2026",
+   "paragraphes": [
+    "Situation classique d'été avec du soleil en début de journée relayé par un régime d'averses l'après-midi dans les Hauts, glissant vers la bordure côtière du nord au fil des heures.",
+    "Le vent est faible avec une composante Sud-Est.",
+    "La mer reste agitée dans l'Ouest et le Sud sous l'effet de la houle australe qui se maintient autour de 1 m 50.",
+    "Peu de changement côté températures."
+   ]
+  },
+  {
+   "titre": "Prévisions pour le mardi 15 décembre 2026",
+   "paragraphes": [
+    "Même type de temps avec des averses l'après-midi plutôt sur la moitié nord du département.",
+    "Le vent de Sud à Sud-Est se renforce, rafales possibles à 50 km/h sur les plages.",
+    "La houle australe s'amortit tandis que la houle cyclonique de BERTRAND commence à agiter les flots dans l'Est (1 m 50 à 2 m en moyenne).",
+    "Températures stationnaires."
+   ]
+  }
+ ]
+}

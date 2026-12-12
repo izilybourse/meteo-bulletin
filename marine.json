@@ -1,0 +1,116 @@
+{
+ "recupere": "2026-12-12T16:31:26Z",
+ "source": "https://meteofrance.re/fr/marine",
+ "avis_houle": "Aucun Avis de houle en cours",
+ "zones": {
+  "cote": {
+   "source": "https://meteofrance.re/fr/marine/cote",
+   "zone": "Côte (20 milles)",
+   "titre": "BULLETIN DE PREVISIONS METEOROLOGIQUES POUR LES ZONES COTIERES DE LA REUNION",
+   "emission": "Bulletin émis le samedi 12 décembre 2026 à 16 heures locales La Réunion (UTC+4)",
+   "notes": [
+    "Bulletin côtier pour la bande des 20 milles nautiques. Vent moyen selon échelle Beaufort. Mer selon échelle Douglas. Attention : en situation normale, les rafales peuvent être supérieures de 40 % au vent moyen et les vagues maximales atteindre 2 fois la hauteur significative."
+   ],
+   "sections": [
+    {
+     "titre": "Bulletin spécial",
+     "paragraphes": [
+      "- Néant."
+     ]
+    },
+    {
+     "titre": "Situation générale et évolution",
+     "paragraphes": [
+      "Vent de secteur Est à Sud-Est faible à modéré.",
+      "Houle australe comprise entre 1m50 et 2m."
+     ]
+    },
+    {
+     "titre": "Prévisions valables pour la nuit du samedi 12 décembre au dimanche 13 décembre et la journée du dimanche 13 décembre",
+     "paragraphes": [
+      "----- DE LA GRANDE CHALOUPE A LA POINTE AU SEL -----",
+      "Régime de brises force 2 à 3 fraichissant Nord-Est 4/5 avec rafales au nord de la Pointe des galets.",
+      "Mer peu agitée devenant agitée au large et au sud de la pointe des aigrettes par houle de Sud-Sud-Est 1 m50 à 2 m.",
+      "----- DE LA POINTE AU SEL A SAINT-JOSEPH -----",
+      "Brises à la côte mais vent de sud-est force 3 à 4 au large fraichissant 4 à 6 avec rafales en journée.",
+      "Mer agitée. Houle australe 1 mètre 50 à 2 mètres.",
+      "----- DE SAINT-JOSEPH A SAINTE-ROSE -----",
+      "Averses passagères.",
+      "Vent de secteur Est force 3 à 4 avec rafales le long du sud sauvage.",
+      "Mer agitée. Houle de Sud-Sud-Ouest voisine de 1 mètre 50.",
+      "----- DE SAINTE-ROSE A LA GRANDE CHALOUPE -----",
+      "Averses passagères.",
+      "Vent de secteur Est à Sud-Est force 2 à 4, parfois 5 sur nord zone avec rafales en journée. Mer peu agitée à localement agitée au large."
+     ]
+    },
+    {
+     "titre": "Tendance pour le lundi 14 décembre",
+     "paragraphes": [
+      "Averses par débordement l'après midi.",
+      "Vent d'Est à Sud-Est force 3. Brises faibles sur les plages de l'Ouest.",
+      "Mer peu agitée à agitée. Houle de secteur Sud voisine de 1 mètre 50."
+     ]
+    },
+    {
+     "titre": "Tendance pour le mardi 15 décembre",
+     "paragraphes": [
+      "Averses par débordement l'après midi.",
+      "Vent de Sud-Est force 3/4 localement 5. Brises sur les baies de la Possession et de Saint-Paul.",
+      "Mer peu agitée à agitée. Houle de secteur Sud voisine de 1 mètre 50 se croisant à une houle d'origine cyclonique approchant les 2 mètres sur le sud sauvage et les côtes nord-est de la Réunion."
+     ]
+    }
+   ],
+   "bulletin_special": "Aucun BMS en cours."
+  },
+  "large": {
+   "source": "https://meteofrance.re/fr/marine/large",
+   "zone": "Large",
+   "titre": "BULLETIN DE PREVISIONS METEOROLOGIQUES POUR LE LARGE DE LA REUNION, DE 15S A 25S ET DE 50E à 60E",
+   "emission": "Bulletin émis le samedi 12 décembre 2026 à 16 heures locales La Réunion (UTC+4)",
+   "notes": [
+    "La vitesse du vent est exprimée en force Beaufort"
+   ],
+   "sections": [
+    {
+     "titre": "Avis",
+     "paragraphes": [
+      "- Néant."
+     ]
+    },
+    {
+     "titre": "Situation générale et évolution",
+     "paragraphes": [
+      "Vent de secteur Est à Sud-Est faible.",
+      "Houle australe comprise entre 1m50 et 2m."
+     ]
+    },
+    {
+     "titre": "Prévisions valables pour la nuit du samedi 12 décembre au dimanche 13 décembre et la journée du dimanche 13 décembre",
+     "paragraphes": [
+      "Averses localement orageuses sur Nord-Ouest zone. Averses éparses ailleurs.",
+      "Vent de secteur Est dominant force 3 à 5, s'établissant Sud-Est force 4 /5 avec rafales entre les 2 îles sœurs en fin d'échéance.",
+      "Mer agitée. Houle de secteur Sud-Ouest entre mètre 50 et 2 mètres."
+     ]
+    },
+    {
+     "titre": "Tendance pour le lundi 14 décembre",
+     "paragraphes": [
+      "Averses éparses.",
+      "Vent de secteur Est à Sud-Est force 2 à 3 s'établissant secteur Nord-Est force 2 à 3 sur Ouest zone large.",
+      "Mer agitée, forte à l'Est de la Réunion à partir de l'après midi par houle de Nord-Est de 2 mètres 00 à 2 mètres 50."
+     ]
+    },
+    {
+     "titre": "Tendance pour le mardi 15 décembre",
+     "paragraphes": [
+      "Averses éparses.",
+      "Vent de secteur Sud-Est à Nord-Est force 2 à 3 sur Ouest zone large s'établissant Sud-Est force 3 à 5 en journée .",
+      "Mer agitée, forte sur Est zone par houle de secteur Est proche de 2 mètres 50."
+     ]
+    }
+   ],
+   "bulletin_special": null
+  }
+ },
+ "erreurs": {}
+}
