@@ -1,0 +1,50 @@
+{
+ "source": "https://meteofrance.re/fr/marine/ack",
+ "titre": "BULLETIN DE PREVISIONS MARINE POUR LA ZONE ACK (AMSTERDAM-CROZET-KERGUELEN)",
+ "emission": "Bulletin rédigé le samedi 19 décembre 2026 à 17 UTC.",
+ "emission_iso": "2026-12-19T17:00:00+00:00",
+ "notes": [
+  "Vitesse du vent moyen en BEAUFORT. Les rafales peuvent être supérieures de 40% au vent moyen."
+ ],
+ "recupere": "2026-12-19T18:31:37Z",
+ "sections": [
+  {
+   "titre": "PARTIE 1 : Avis",
+   "paragraphes": [
+    "- Coup de vent force 8 prévu sur Sud CRO."
+   ]
+  },
+  {
+   "titre": "PARTIE 2 : Situation générale le samedi 19 décembre 2026 à 12 UTC",
+   "paragraphes": [
+    "- Anticyclone 1027 hPa vers 32S/71E, se déplaçant lentement vers l'Est.",
+    "- Dépression 990 hPa vers 49S/56E, associée à un front froid (CF) axé 49S/56E, 46S/57E, 37S/45E et un front chaud (WF) axé 49S/56E, 50S/60E, 44S/65E, se déplaçant vers l'Est à 25/30 kt."
+   ]
+  },
+  {
+   "titre": "PARTIE 3 : Prévisions valables 24 heures du samedi 19 décembre 2026 à 18 UTC au dimanche 20 décembre 2026 à 18 UTC",
+   "paragraphes": [
+    "----- WAM (30S/40S, 50E/65E) -----",
+    "Pluies, grains et avers ses frontales sous CF. Rafales.",
+    "VENT : Nord à Nord-Ouest 4 à 5 à l'avant du front, revenant secteur Sud 4/5 localement 6 à l'arrière. Rafales.",
+    "MER : agitée. Petite houle de Sud-Ouest.",
+    "VISI : mauvaise à très mauvaise sous précipitations.",
+    "----- AMS (30S/40S, 65E/80E) -----",
+    "Rares averses; mais averses frontales sous CF en fin de période sur extrême Sud-Ouest zone.",
+    "VENT : anticyclonique 3/4, fraîchissant bientôt Nord à Nord-Ouest 4/5 localement 6.",
+    "MER : agitée, localement forte. Petite houle de Sud-Ouest voisine de 2 mètres, s'amortissant.",
+    "VISI : mauvaise sous précipitations.",
+    "----- CRO (40S/50S, 50E/65E) -----",
+    "Pluies, grains et averses frontales sous CF. Rafales.",
+    "VENT : Nord-Ouest force 6 à l'avant du front, revenant secteur Ouest 6/7 localement 8 à l'arrière, mollissant bientôt Sud-Ouest 5/6 localement 7. Rafales sous grains.",
+    "MER : forte à très forte du Nord au Sud. Houle de Sud-Ouest 3/4 mètres.",
+    "VISI : mauvaise sous précipitations.",
+    "------ KER (40S/50S, 65E/80E) -----",
+    "Pluies, grains et averses frontales sous CF. Rafales.",
+    "VENT : variable et faible en début de période sur Est zone, secteur Nord 5/6 sur Ouest zone, s'orientant Nord-Ouest 6 localement 7 à l'avant du front et revenant secteur Ouest 5/6 localement 7 à l'arrière.",
+    "MER : forte devenant très forte sur Sud-Ouest zone. Houle de Sud-Ouest 2/3 mètres s'amplifiant.",
+    "VISI : mauvaise à sous précipitations."
+   ]
+  }
+ ]
+}

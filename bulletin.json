@@ -1,0 +1,53 @@
+{
+ "source": "https://meteofrance.re/fr",
+ "titre": "BULLETIN DE PREVISIONS METEOROLOGIQUES",
+ "emission": "Bulletin émis le samedi 19 décembre 2026 à 15 heures locales de La Réunion (UTC+4)",
+ "emission_iso": "2026-12-19T15:00:00+04:00",
+ "recupere": "2026-12-19T18:31:08Z",
+ "sections": [
+  {
+   "titre": "Situation générale",
+   "paragraphes": [
+    "Pas de vigilance particulière.",
+    "Masse d'air relativement sèche avec peu de vent."
+   ]
+  },
+  {
+   "titre": "Prévisions pour la nuit du samedi 19 décembre 2026 au dimanche 20 décembre 2026",
+   "paragraphes": [
+    "La nuit s'annonce assez calme sous un ciel la plupart du temps clair à étoilé sur une majeure partie du département. Seules quelques gouttes peuvent s'inviter de temps en temps le long du littoral Est.",
+    "Les températures minimales s'échelonnent entre 22 et 25°C sur le littoral, entre 15 et 20°C dans les terres et 10°C au Maïdo et au Pas de Bellecombe.",
+    "Le vent de secteur Est faiblit et laisse la place aux brises sur le pourtour littoral.",
+    "La mer est peu agitée à agitée. La houle d'Est est voisine des 1 mètre 50 sur le littoral Est."
+   ]
+  },
+  {
+   "titre": "Prévisions pour le dimanche 20 décembre 2026",
+   "paragraphes": [
+    "Le début de journée commence sous un ciel dégagé et un franc soleil. Dans le courant de la matinée, les classiques nuages d'évolution diurne prennent place sur les reliefs et au cœur de l'île. Comme la veille, ils s'annoncent plus présents dans l'intérieur de l'île et débordent parfois en direction des littoraux Sud et Ouest du département. Ils occasionnent même de très rares averses, surtout dans les hauts. Sur le littoral Nord et Est, l'ambiance reste lumineuse et l'impression de beau temps demeure. Au-dessus de 2000 mètres, les sommets bénéficient de bonnes conditions ensoleillées.",
+    "En soirée, les nuages se dissipent pour laisser la place à un ciel étoilé.",
+    "Les températures maximales atteignent 29 à 32°C sur la frange littorale, 25 à 28°C dans les Cirques et 20 à 21°C au Maïdo et au Volcan.",
+    "Le vent reste faible et laisse le plus souvent sa place à de petites brises.",
+    "La mer est peu agitée à agitée avec toujours la présence d'une houle d'Est de 1 mètre 50."
+   ]
+  },
+  {
+   "titre": "Prévisions pour le lundi 21 décembre 2026",
+   "paragraphes": [
+    "C'est un beau et agréable début de semaine qui nous attend. En effet, après une belle matinée, le ciel se charge en nuages qui laissent échapper ici ou là quelques petites gouttes dans les hauts. L'après-midi, poussée par le vent de Nord, la couverture nuageuse s'étale et déborde vers le Sud Sauvage. Partout ailleurs, de belles conditions ensoleillées nous attendent. Toute au long de la journée, les plages de l'Ouest et du Sud-Ouest bénéficient, tout comme les sommets de plus de 1800 mètres d'altitude, d'un généreux soleil.",
+    "Les températures sont stationnaires.",
+    "Le vent tourne progressivement au secteur Nord en restant faible.",
+    "La mer est peu agitée. La houle d'alizé est voisine de 1 mètre."
+   ]
+  },
+  {
+   "titre": "Prévisions pour le mardi 22 décembre 2026",
+   "paragraphes": [
+    "C'est une journée de transition avec vraisemblablement un temps plus chaud et plus humide. Il faudra donc s'attendre à quelques gouttes en matinée au vent puis quelques averses par évolution diurne dans l'intérieur et sous le vent.",
+    "Les températures sont en légère hausse.",
+    "Le vent reste faible de secteur Nord à Nord-Est.",
+    "La mer est peu agitée sans véritable houle."
+   ]
+  }
+ ]
+}
