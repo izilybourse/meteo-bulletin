@@ -1,0 +1,47 @@
+{
+ "source": "https://meteofrance.re/fr",
+ "titre": "BULLETIN DE PREVISIONS METEOROLOGIQUES",
+ "emission": "Bulletin émis le samedi 26 décembre 2026 à 19 heures locales de La Réunion (UTC+4)",
+ "emission_iso": "2026-12-26T19:00:00+04:00",
+ "recupere": "2026-12-26T17:31:04Z",
+ "sections": [
+  {
+   "titre": "Situation générale",
+   "paragraphes": [
+    "Pas de vigilance particulière.",
+    "Fin de la vigilance jaune pour fortes pluies et orages ce samedi soir. Moins de pluie pour dimanche."
+   ]
+  },
+  {
+   "titre": "Prévisions pour la nuit du samedi 26 décembre 2026 au dimanche 27 décembre 2026",
+   "paragraphes": [
+    "La situation se calme, l'île retrouve des conditions plus sèches pour la nuit avec toujours la présence de nuages d'altitude qui masquent par moment la voûte céleste. Il a plu dans tous les Hauts cet après-midi mais c'est dans l'Ouest et le Sud que l'on a observé les pluies les plus significatives avec 55 mm à la Plaine des Makes en 3H (de 14 à 16h), 44 mm au Guillaume et 43 mm au tevelave.",
+    "Les températures sont douces et en légère hausse par rapport à la nuit précédente.",
+    "A noter 2 records mensuels de températures aujourd'hui avec 32.3 degrés à Bellevue Bras-Panon (ancien record 31.4 °C le 4 décembre 2025) et 34.8 °C au Gros Piton Sainte-Rose (ancien record 34.3 °C le 25/12/2017)."
+   ]
+  },
+  {
+   "titre": "Prévisions pour le dimanche 27 décembre 2026",
+   "paragraphes": [
+    "Encore une journée placée sous le signe de la chaleur, de nouveaux records pourraient être battus dans l'Est, les températures maximales devraient comprises entre 32 et 35 degrés sur le front de mer. Côté ciel, rien de très nouveau par rapport à samedi, on compose toujours avec des nuages élevés plus ou moins épais avec une majorité de soleil en matinée, un ciel plus gris l'après-midi notamment dans l'ouest et le sud avec des averses de saison. Ces pluies devraient être plus rares et moins fortes que samedi.",
+    "Le vent reste modeste généralement de secteur Est. La mer devient agitée dans le sud et l'ouest sous l'effet d'une houle australe proche de 2 mètres en moyenne."
+   ]
+  },
+  {
+   "titre": "Prévisions pour le lundi 28 décembre 2026",
+   "paragraphes": [
+    "Quelques averses sans importance concernent le littoral Est en matinée, tandis qu'ailleurs les conditions sont clémentes. Les averses de l'après-midi dans les Hauts sont encore rares sous un ciel qui laisse peu de place au soleil.",
+    "Le vent d'Est fraîchit légèrement et la houle australe s'amortit.",
+    "Les températures sont stationnaires."
+   ]
+  },
+  {
+   "titre": "Prévisions pour le mardi 29 décembre 2026",
+   "paragraphes": [
+    "Le voile de nuages élevés devient moins épais, il fait beau le matin mais gris en montagne l'après-midi avec un risque d'averses orageuses notamment dans l'Ouest. Le vent semble s'orienter au Sud-Est et s'accélère sur Saint-Pierre.",
+    "La mer est peu agitée partout sur la côte.",
+    "Les températures évoluent très peu et restent souvent proches des records d'un mois de décembre."
+   ]
+  }
+ ]
+}

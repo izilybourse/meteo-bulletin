@@ -1,0 +1,51 @@
+{
+ "source": "https://meteofrance.re/fr/marine/ack",
+ "titre": "BULLETIN DE PREVISIONS MARINE POUR LA ZONE ACK (AMSTERDAM-CROZET-KERGUELEN)",
+ "emission": "Bulletin rédigé le samedi 26 décembre 2026 à 17 UTC.",
+ "emission_iso": "2026-12-26T17:00:00+00:00",
+ "notes": [
+  "Vitesse du vent moyen en BEAUFORT. Les rafales peuvent être supérieures de 40% au vent moyen."
+ ],
+ "recupere": "2026-12-26T17:31:36Z",
+ "sections": [
+  {
+   "titre": "PARTIE 1 : Avis",
+   "paragraphes": [
+    "- Avis de Coup de vent en cours sur CRO."
+   ]
+  },
+  {
+   "titre": "PARTIE 2 : Situation générale le samedi 26 décembre 2026 à 12 UTC",
+   "paragraphes": [
+    "- Dépression 989 hPa vers 48S/58E, déplacement Sud-Est 20kt avec front froid axé 28S/63E, 32S/66E, 40S/67E, 47S/67E, 50S/58E, 48S53E et 39S52E.",
+    "- Dépression secondaire 994hPa vers 42S57E, déplacement Sud-Est 20kt avec front associé s'enroulant autour du minimum.",
+    "- Anticyclone 1029 hPa vers 37S/83E, quasi stationnaire."
+   ]
+  },
+  {
+   "titre": "PARTIE 3 : Prévisions valables 24 heures du samedi 26 décembre 2026 à 18 UTC au dimanche 27 décembre 2026 à 18 UTC",
+   "paragraphes": [
+    "----- WAM (30S/40S, 50E/65E) -----",
+    "Averses éparses, plus nombreuses au sud au début.",
+    "VENT : Nord-Ouest à Sud-Ouest force 4 à 6 du nord au sud, temporairement 7 avec rafales sur extrême sud, faiblissant bientôt 2 à 4 par le Nord-Ouest en devenant anticyclonique.",
+    "MER : Forte à très forte devenant agitée par l'Ouest à la fin. Houle de secteur Ouest à Sud-Ouest 3 à 4 m.",
+    "VISI : Moyenne sous précipitations.",
+    "----- AMS (30S/40S, 65E/80E) -----",
+    "Averses frontale sur Ouest zone, se décalant vers l'Est.",
+    "VENT : Nord à Nord-Ouest 4 à 6, temporairement 7 au sud au début, faiblissant sur Ouest zone de secteur Ouest 3 à 4 à la fin.",
+    "MER : Agité à forte avec l'arrivée d'une houle d'Ouest de 2 à 3m.",
+    "VISI : Mauvaise sous précipitations.",
+    "----- CRO (40S/50S, 50E/65E) -----",
+    "Fréquentes averses, s'atténuant.",
+    "VENT : Nord-Ouest à Sud-Ouest 5 à 7, parfois 8 au début sur le nord de la zone. Rafales.",
+    "MER : Forte à très forte, devenant agitée sur le Nord-Ouest de la zone à la fin. Houle de secteur Nord puis Sud-Ouest de 3 à 4 m, s'atténuant 2m sur le Nord-Ouest de la zone à la fin.",
+    "VISI : Mauvaise sous précipitations.",
+    "------ KER (40S/50S, 65E/80E) -----",
+    "Averses frontale sur Ouest zone, se décalant vers l'Est.",
+    "VENT : Nord à Nord-Ouest 5 à 7 avec rafales s'orientant Ouest à Sud-Ouest 5 à 6.",
+    "MER : Forte à très forte, localement agitée sur l'Est au début. Houle de Sud-Ouest 2 à 3 m s'orientant Nord-Ouest.",
+    "VISI : Mauvaise sous précipitations."
+   ]
+  }
+ ]
+}
