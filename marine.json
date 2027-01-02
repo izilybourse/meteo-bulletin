@@ -1,0 +1,111 @@
+{
+ "recupere": "2027-01-02T21:02:24Z",
+ "source": "https://meteofrance.re/fr/marine",
+ "avis_houle": "Aucun Avis de houle en cours",
+ "zones": {
+  "cote": {
+   "source": "https://meteofrance.re/fr/marine/cote",
+   "zone": "Côte (20 milles)",
+   "titre": "BULLETIN DE PREVISIONS METEOROLOGIQUES POUR LES ZONES COTIERES DE LA REUNION",
+   "emission": "Bulletin émis le samedi 2 janvier 2027 à 16 heures locales La Réunion (UTC+4)",
+   "notes": [
+    "Bulletin côtier pour la bande des 20 milles nautiques. Vent moyen selon échelle Beaufort. Mer selon échelle Douglas. Attention : en situation normale, les rafales peuvent être supérieures de 40 % au vent moyen et les vagues maximales atteindre 2 fois la hauteur significative."
+   ],
+   "sections": [
+    {
+     "titre": "Bulletin spécial",
+     "paragraphes": [
+      "- Néant."
+     ]
+    },
+    {
+     "titre": "Situation générale et évolution",
+     "paragraphes": [
+      "Vent s'orientant au secteur nord."
+     ]
+    },
+    {
+     "titre": "Prévisions valables pour la nuit du samedi 02 janvier au dimanche 03 janvier et la journée du dimanche 03 janvier",
+     "paragraphes": [
+      "----- DE LA GRANDE CHALOUPE A LA POINTE AU SEL -----",
+      "Vent de secteur Nord force 3 à 4 localement force 5 avec rafales au sud de la Pointe des Aigrettes en journée de dimanche.",
+      "Mer peu agitée à agitée au large.",
+      "----- DE LA POINTE AU SEL A SAINT-JOSEPH -----",
+      "Régime de brises force 2 à 3 à la côte, s'orientant nord-ouest 3 à 4, parfois 5, au nord de St-Pierre en journée.",
+      "Mer peu agitée.",
+      "----- DE SAINT-JOSEPH A SAINTE-ROSE -----",
+      "Averses par débordement en cours d'après-midi de dimanche.",
+      "Vent de Nord force 3 à 4 localement force 5 avec rafales au nord de la Pointe de la Table en journée, devenant variable force 2 à 3 avec régime de brises au sud de la Pointe de la Table en journée.",
+      "Mer peu agitée à la côte à agitée au large.",
+      "----- DE SAINTE-ROSE A LA GRANDE CHALOUPE -----",
+      "Vent de secteur Nord force 3 à 4 , parfois 5 en journée vers Ste-Rose.",
+      "Mer peu agitée à localement agitée."
+     ]
+    },
+    {
+     "titre": "Tendance pour le lundi 04 janvier",
+     "paragraphes": [
+      "Averses éparses.",
+      "Vent de Nord à Nord-Est force 2 à 4, localement 5 au nord-ouest et sud-est zone. Régime de brises sur les côtes sud de l'île.",
+      "Mer peu agitée devenant agitée en fin de journée au sud avec l'arrivée d'une houle de Sud-Ouest entre 1 mètre et 1 mètre 50."
+     ]
+    },
+    {
+     "titre": "Tendance pour le mardi 05 janvier",
+     "paragraphes": [
+      "Averses localement grains.",
+      "Vent de nord-est 3 à 4 parfois 5. Régime de brises au sud-ouest et au nord-est de l'île. Rafales possibles sous grains. Mer peu agitée à agitée. Houle australe s'amplifiant sur l'ouest et le sud de l'île entre 1 mètre 50 et 2 mètres."
+     ]
+    }
+   ],
+   "bulletin_special": "Aucun BMS en cours."
+  },
+  "large": {
+   "source": "https://meteofrance.re/fr/marine/large",
+   "zone": "Large",
+   "titre": "BULLETIN DE PREVISIONS METEOROLOGIQUES POUR LE LARGE DE LA REUNION, DE 15S A 25S ET DE 50E à 60E",
+   "emission": "Bulletin émis le samedi 2 janvier 2027 à 16 heures locales La Réunion (UTC+4)",
+   "notes": [
+    "La vitesse du vent est exprimée en force Beaufort"
+   ],
+   "sections": [
+    {
+     "titre": "Avis",
+     "paragraphes": [
+      "- Néant."
+     ]
+    },
+    {
+     "titre": "Situation générale et évolution",
+     "paragraphes": [
+      "Vent s'orientant au secteur nord."
+     ]
+    },
+    {
+     "titre": "Prévisions valables pour la nuit du samedi 02 janvier au dimanche 03 janvier et la journée du dimanche 03 janvier",
+     "paragraphes": [
+      "Averses éparses, plus fréquentes sur extrême sud.",
+      "Vent de secteur Nord 3 à 5. Mer peu agitée à agitée sur sud zone."
+     ]
+    },
+    {
+     "titre": "Tendance pour le lundi 04 janvier",
+     "paragraphes": [
+      "Averses éparses, devenant plus nombreuses sur le nord et le sud de la zone.",
+      "Vent de secteur Nord-Est force 2 à 4.",
+      "Mer peu agitée à agitée du nord au sud. Arrivée d'une houle de Sud-Ouest vers 1 mètre 50."
+     ]
+    },
+    {
+     "titre": "Tendance pour le mardi 05 janvier",
+     "paragraphes": [
+      "Averses et grains.",
+      "Vent de nord-est dominant force 2 à 4 . Rafales sous grains. mer agitée sur une large moitié sud. Houle australe gagnant la moité sud de la zone entre 1 mètre 50 et 2 mètres 50 du nord au sud."
+     ]
+    }
+   ],
+   "bulletin_special": null
+  }
+ },
+ "erreurs": {}
+}

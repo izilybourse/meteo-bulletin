@@ -1,0 +1,50 @@
+{
+ "source": "https://meteofrance.re/fr/marine/ack",
+ "titre": "BULLETIN DE PREVISIONS MARINE POUR LA ZONE ACK (AMSTERDAM-CROZET-KERGUELEN)",
+ "emission": "Bulletin rédigé le samedi 2 janvier 2027 à 15 UTC.",
+ "emission_iso": "2027-01-02T15:00:00+00:00",
+ "notes": [
+  "Vitesse du vent moyen en BEAUFORT. Les rafales peuvent être supérieures de 40% au vent moyen."
+ ],
+ "recupere": "2027-01-02T21:02:24Z",
+ "sections": [
+  {
+   "titre": "PARTIE 1 : Avis",
+   "paragraphes": [
+    "- Néant."
+   ]
+  },
+  {
+   "titre": "PARTIE 2 : Situation générale le samedi 2 janvier 2027 à 12 UTC",
+   "paragraphes": [
+    "- Front froid (CF), s'étendant sur nord-est WAM, AMS et nord KER, déplacement Est 20/25 kt.",
+    "- Front froid (CG) attendu sur ouest CRO et sud WAM plus tard."
+   ]
+  },
+  {
+   "titre": "PARTIE 3 : Prévisions valables 24 heures du samedi 2 janvier 2027 à 18 UTC au dimanche 3 janvier 2027 à 18 UTC",
+   "paragraphes": [
+    "----- WAM (30S/40S, 50E/65E) -----",
+    "Pluies et averses frontales au Nord-Est au début (CF), au sud à la fin (CG).",
+    "VENT : Secteur Ouest 4 à 6 fraîchissant 6 à 7 au Sud à la fin . Rafales.",
+    "MER : Forte devenant très forte à la fin au sud-ouest.",
+    "VISI : Mauvaise sous précipitations.",
+    "----- AMS (30S/40S, 65E/80E) -----",
+    "Pluie, averses et grains.",
+    "VENT : Nord-Ouest 4 à 6 localement 7 à l'avant du front (CF) et revenant ouest puis nord-ouest 3 à 5 localement 6 à l'arrière. Rafales.",
+    "MER : Forte, localement très forte au sud.",
+    "VISI : Mauvaise à très mauvaise sous précipitations.",
+    "----- CRO (40S/50S, 50E/65E) -----",
+    "Averses frontales (CG) sur ouest zone plus tard.",
+    "VENT : Anticyclonique 2 à 4 fraîchissant bientôt secteur nord 5 à 6 parfois 7 à l'avant du front (CG) revenant ouest 6 à 7 à l'arrière. Rafales.",
+    "MER : Agitée à forte devenant forte à très forte à la fin.",
+    "VISI : Mauvaise sous précipitations.",
+    "------ KER (40S/50S, 65E/80E) -----",
+    "Pluie et fréquentes averses sur Nord zone au début",
+    "VENT :Nord-ouest 4 à 6, localement 7 au nord au début, puis anticyclonique 3 à 5 puis secteur nord 5 à 6 par ouest zone à la fin.",
+    "MER : Forte, agitée sur l'ouest bientôt.",
+    "VISI : Mauvaise sous précipitations."
+   ]
+  }
+ ]
+}

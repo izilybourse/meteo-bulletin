@@ -1,0 +1,72 @@
+{
+ "radar": {
+  "frames": [
+   {
+    "file": "radar_00.jpg",
+    "date": "02/01/2027 18:00:00"
+   },
+   {
+    "file": "radar_01.jpg",
+    "date": "02/01/2027 18:15:00"
+   },
+   {
+    "file": "radar_02.jpg",
+    "date": "02/01/2027 18:30:00"
+   },
+   {
+    "file": "radar_03.jpg",
+    "date": "02/01/2027 18:45:00"
+   },
+   {
+    "file": "radar_04.jpg",
+    "date": "02/01/2027 19:00:00"
+   },
+   {
+    "file": "radar_05.jpg",
+    "date": "02/01/2027 19:15:00"
+   },
+   {
+    "file": "radar_06.jpg",
+    "date": "02/01/2027 19:30:00"
+   },
+   {
+    "file": "radar_07.jpg",
+    "date": "02/01/2027 19:45:00"
+   },
+   {
+    "file": "radar_08.jpg",
+    "date": "02/01/2027 20:00:00"
+   },
+   {
+    "file": "radar_09.jpg",
+    "date": "02/01/2027 20:15:00"
+   },
+   {
+    "file": "radar_10.jpg",
+    "date": "02/01/2027 20:30:00"
+   },
+   {
+    "file": "radar_11.jpg",
+    "date": "02/01/2027 20:45:00"
+   },
+   {
+    "file": "radar_12.jpg",
+    "date": "02/01/2027 21:00:00"
+   }
+  ],
+  "date_affichee": "02/01/2027 21:00:00",
+  "recupere": "2027-01-02T21:03:11Z",
+  "source": "https://meteofrance.re/fr/images-radar"
+ },
+ "crues": {
+  "image": "crues.png",
+  "recupere": "2027-01-02T21:03:23Z",
+  "source": "https://www.vigicrues-reunion.re/"
+ },
+ "cyclone_mf": {
+  "image": "cyclone_mf.png",
+  "date_affichee": null,
+  "recupere": "2027-01-02T21:03:31Z",
+  "source": "https://meteofrance.re/fr/cyclone"
+ }
+}

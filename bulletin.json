@@ -1,0 +1,57 @@
+{
+ "source": "https://meteofrance.re/fr",
+ "titre": "BULLETIN DE PREVISIONS METEOROLOGIQUES",
+ "emission": "Bulletin émis le samedi 02 janvier 2027 à 16 heures locales de La Réunion (UTC+4)",
+ "emission_iso": "2027-01-02T16:00:00+04:00",
+ "recupere": "2027-01-02T21:01:32Z",
+ "sections": [
+  {
+   "titre": "Situation générale",
+   "paragraphes": [
+    "Vigilance jaune forte chaleur en cours.",
+    "L'ensemble du personnel de Météo-France à la Réunion vous présente ses meilleurs vœux pour 2027.",
+    "Poursuite d'un temps assez sec et chaud dans un flux de Nord modéré."
+   ]
+  },
+  {
+   "titre": "Prévisions pour la nuit du samedi 2 janvier 2027 au dimanche 3 janvier 2027",
+   "paragraphes": [
+    "En fin de journée les nuages se désagrège lentement et lorsque le soleil se couche, il laisse derrière lui encore bon nombre de nuages qui gravitent dans le ciel réunionnais. Un peu plus tard en soirée, la majeure partie de l'île peut profiter d'un ciel dégagé, propice à l'observation des étoiles. Seule la frange littoral Nord peine à se débarrasser d'une grisaille persistante portée par le flux de Nord d'où s'échappent quelques petites averses. Ces petites entrées maritimes perdure ainsi une bonne partie de la nuit.",
+    "Le flux de Nord reste modéré, les rafales sont inférieures à 40 km/h, le Sud et le Nord bénéficient d'un régime de brises.",
+    "Les températures minimales sont plutôt élevées, comprises entre 25 et 28°C sur le littoral, 18 à 22°C dans les terres et autour de 12 à 13°C au Maïdo ou au Pas de Bellecombe.",
+    "La mer est agitée au Sud et peu agitée ailleurs, au fil des heures la mer s'atténue."
+   ]
+  },
+  {
+   "titre": "Prévisions pour le dimanche 3 janvier 2027",
+   "paragraphes": [
+    "Une journée chaude et humide avec une instabilité plus marquée.",
+    "Au lever du jour le soleil brille presque partout, quelques nuages empiètent sur le front de mer de La Grande Chaloupe à Sainte-Suzanne.",
+    "Au fil de la matinée, alors que le chef-lieu essuie de petites averses, les premières pentes commencent à se charger en nuages. Sur un large quart sud-est, la couverture nuageuse est dense et les imposants cumulus, voire cumulonimbus qui s'y développent apportent dès la mi-journée leur lot d'averses, pouvant être localement soutenues. Dans un contexte d'importantes chaleurs, d'humidité et d'instabilité, quelques coups de tonnerre ne sont pas à exclure du côté du volcan, de la Plaine des Cafres, du Tampon ou de Saint-Philippe. Ces averses parfois intenses, sont prévues entre la mi-journée à le début de soirée. Ailleurs les nuages de pentes n'apportent guerre plus que quelques gouttes ou farines et dans l'ensemble le littoral bénéficie d'un temps clément et bien souvent ensoleillé.",
+    "Le vent de secteur nord est faible à modéré, les rafales sont voisine de 40 à 50 km/h de la Pointe des Aigrettes à Saint-Pierre et dans une moindre mesure entre Saint-Rose et Saint-Benoît.",
+    "Les températures maximales sont en légère hausse, comprises entre 34 et 37°C près du rivage, 25 à 30°C dans les terres, 22 à 24°C sur les principaux sommets.",
+    "La mer est peu agitée."
+   ]
+  },
+  {
+   "titre": "Prévisions pour le lundi 4 janvier 2027",
+   "paragraphes": [
+    "Ce début de semaine marque une période particulièrement chaude, humide et instable.",
+    "La journée débute sous un ciel plutôt clément et chaud, mais rapidement les nuages de pentes se développent et s'installent un peu partout le long du piémont. Dès la fin de matinée, des averses se déclenchent notamment vers le volcan, Saint-Louis ou le Sud Sauvage. Les précipitations se montrent parfois significatives et quelques coups de tonnerre ne sont pas à exclure. Le nord et l'ouest sont davantage à l'abri de ces précipitations.",
+    "Le vent reste orienté au secteur nord, apportant chaleur et humidité. Les rafales sont voisines de 40 à 50 km/h sur les façades exposées.",
+    "Les températures maximales sont comprises entre 35 et 37°C près du rivage.",
+    "La mer est peu agitée, mais devient agitée au fil de la journée avec l'arrivée d'une houle australe qui s'amplifie graduellement au fil des jours à venir."
+   ]
+  },
+  {
+   "titre": "Prévisions pour le mardi 5 janvier 2027",
+   "paragraphes": [
+    "Toujours un peu plus de chaleur, d'humidité et instabilité !",
+    "Les nuages s'installent tôt en matinée ; d'imposant cumulus et cumulonimbus se développent au fil des heures apportant de fréquentes averses un peu partout sur l'île, mais principalement sur un large quart sud-est, au et sous le vent du relief. L'ouest peut espérer avoir un temps un peu plus calme qu'ailleurs. Le risque orageux est bien présent, notamment sur les contreforts est du volcan ainsi que vers Saint-Philippe.",
+    "Le flux s'oriente au nord-est tout en étant globalement faible. Les brises prédominent à l'ouest et au sud.",
+    "Les températures sont stationnaires, mais restent chaude pour la saison et toujours supérieures aux normales.",
+    "La mer est peu agitée au nord et agitée au sud au déferlement d'une houle australe s'amplifiant et voisine de 1 mètre 50."
+   ]
+  }
+ ]
+}
